@@ -3,6 +3,7 @@
 use App\Http\Controllers\SapaController;
 use App\Http\Controllers\ProductController;
 use App\Http\Controllers\MahasiswaController;
+use App\Http\Controllers\CategoryController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -50,4 +51,4 @@ Route::put('/product/{id}', [ProductController::class, 'update']);
 Route::delete('/product/{id}', [ProductController::class, 'destroy']);
 
 // membuat routing menggunakan resource controller untuk kategori produk (dibuat pada B.3)
-Route::resource('/category', CategoryController::class);
+Route::get('/category', [CategoryController::class, 'index']);
